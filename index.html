@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Mathys</title>
+  <meta name="description" content="Portfolio de Mathys — développement, jeux vidéo, informatique" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-shape shape-tl">
+    <svg viewBox="0 0 200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M-10,40 C50,60 80,10 100,-10" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M-10,80 C60,100 120,40 140,-10" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+    </svg>
+  </div>
+  <div class="bg-shape shape-bl">
+    <svg viewBox="0 0 200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M-10,120 C60,120 80,160 120,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M-10,160 C40,160 60,190 80,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+    </svg>
+  </div>
+  <div class="bg-shape shape-br">
+    <svg viewBox="0 0 200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M210,60 C150,80 120,140 80,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M210,110 C160,120 140,170 120,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M210,160 C180,165 170,190 160,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+    </svg>
+  </div>
+  <div class="top-bar-wrapper">
+    <div class="top-line"></div>
+    <div class="top-text">#PORTFOLIO2026</div>
+  </div>
+  <nav>
+    <div class="nav-inner">
+      <div class="logo">Mathys.</div>
+      <div class="nav-links">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <header class="hero wrap">
+    <div class="hero-content-wrapper">
+      <div class="hero-main">
+        <h1>Mathys<br>Payet <span class="divider">|</span></h1>
+        <div class="hero-desc">
+          <p>Bonjour, je m'appelle Mathys Payet. Je suis élève en seconde TNE, option CIEL (Cybersécurité, Informatique et Réseaux Électroniques). Passionné par l'informatique et les nouvelles technologies, je souhaite poursuivre mes études en Bac Pro CIEL afin de développer mes compétences dans les réseaux, l'électronique et l'informatique.</p>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="photo.jpg" alt="Photo de Mathys Payet">
+      </div>
+    </div>
+  </header>
+  <section id="about" class="wrap">
+    <h2>À propos</h2>
+    <div class="content-box">
+      <p>Je m'appelle Mathys. J'aime apprendre à programmer, créer des jeux vidéo, comprendre comment fonctionnent les ordinateurs et les logiciels. Je passe beaucoup de temps sur des projets personnels pour progresser. Objectif : travailler dans le développement ou l'informatique.</p>
+    </div>
+  </section>
+  <section id="skills" class="wrap">
+    <h2>Compétences</h2>
+    <div class="skills">
+      <div class="skill">HTML / CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">Unity / C#</div>
+    </div>
+  </section>
+  <section id="projects" class="wrap">
+    <h2>Projets</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Jeu de plateforme</h3>
+        <p>Mini jeu créé avec Unity : déplacements, sauts, ennemis et pièces à collecter.</p>
+        <a class="btn" href="jeux-plateforme.html">Voir le projet</a>
+      </div>
+      <div class="project">
+        <h3>Le Chat - Bot Discord</h3>
+        <p>Bot complet en Python avec modération, logs, gestion des rôles et automatisation Disboard.</p>
+        <a class="btn" href="le-chat-bot.html">Voir le projet</a>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="wrap">
+    <h2>Contact</h2>
+    <form class="contact" action="https://formsubmit.co/payet.mathys.pro@gmail.com" method="POST">
+      <input type="text" name="nom" placeholder="Ton nom" required />
+      <input type="email" name="email" placeholder="Ton e-mail" required />
+      <textarea name="message" placeholder="Ton message" rows="5" required></textarea>
+      <input type="hidden" name="_next" value="#">
+      <input type="hidden" name="_captcha" value="false">
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+  <footer>
+    © 2026 — Mathys
+  </footer>
+
+</body>
+</html>

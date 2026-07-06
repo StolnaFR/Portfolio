@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Le Chat Bot — Mathys</title>
+  <meta name="description" content="Bot Discord complet développé en Python avec modération, logs et gestion des rôles" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <div class="bg-shape shape-tl">
+    <svg viewBox="0 0 200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M-10,40 C50,60 80,10 100,-10" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M-10,80 C60,100 120,40 140,-10" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+    </svg>
+  </div>
+  <div class="bg-shape shape-bl">
+    <svg viewBox="0 0 200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M-10,120 C60,120 80,160 120,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M-10,160 C40,160 60,190 80,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+    </svg>
+  </div>
+  <div class="bg-shape shape-br">
+    <svg viewBox="0 0 200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M210,60 C150,80 120,140 80,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M210,110 C160,120 140,170 120,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+      <path d="M210,160 C180,165 170,190 160,210" fill="none" stroke="#2c3545" stroke-width="0.8"/>
+    </svg>
+  </div>
+  <div class="top-bar-wrapper">
+    <div class="top-line"></div>
+    <div class="top-text">#PORTFOLIO2026</div>
+  </div>
+  <nav>
+    <div class="nav-inner">
+      <div class="logo">Mathys.</div>
+      <div class="nav-links">
+        <a href="index.html#about">À propos</a>
+        <a href="index.html#skills">Compétences</a>
+        <a href="index.html#projects">Projets</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <main class="wrap project-detail">
+    
+    <div class="project-header">
+      <h1 class="titre-Le-chat">Le Chat</h1>
+      <p classe="test">Bot Discord complet et modulaire pour la gestion communautaire</p>
+    </div>
+      <div class="tech-stack">
+        <span class="tech-badge">Python</span>
+        <span class="tech-badge">discord.py</span>
+        <span class="tech-badge">JSON</span>
+      </div>
+    </div>
+
+    <div style="margin: 2rem 0; border-radius: 0.5rem; overflow: hidden;">
+      <img src="le-chat-bot.png" alt="Le Chat Discord Bot" class="img-chat">
+    </div>
+
+    <section class="features-section">
+      <h2>À propos du projet</h2>
+      <p>
+        Le Chat est un bot Discord complet développé en Python, conçu pour offrir une solution de gestion et de modération complète pour les serveurs Discord. Avec une architecture modulaire basée sur les Cogs, il permet d'ajouter facilement de nouvelles fonctionnalités et de maintenir un code propre et organisé.
+      </p>
+    </section>
+
+    <section class="features-section">
+      <h2>Fonctionnalités principales</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Modération avancée</h3>
+          <p>Commandes de modération complètes pour maintenir l'ordre sur votre serveur :</p>
+          <ul class="feature-list">
+            <li>Ban de membres</li>
+            <li>Kick de membres</li>
+            <li>Mute/Unmute</li>
+            <li>Systèmes d'avertissements</li>
+            <li>Suppression en masse de messages</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Système de logs complets</h3>
+          <p>Suivi détaillé de toute l'activité du serveur :</p>
+          <ul class="feature-list">
+            <li>Arrivées et départs de membres</li>
+            <li>Messages supprimés</li>
+            <li>Messages modifiés</li>
+            <li>Actions de modération</li>
+            <li>Événements du serveur</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Gestion des rôles</h3>
+          <p>Système flexible de gestion des rôles et permissions :</p>
+          <ul class="feature-list">
+            <li>Menus de rôles interactifs</li>
+            <li>Rôles par réaction (Reaction Roles)</li>
+            <li>Restrictions par rôle</li>
+            <li>Attribution automatique de rôles</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Automatisation Disboard</h3>
+          <p>Intégration avec Disboard pour optimiser votre visibilité :</p>
+          <ul class="feature-list">
+            <li>Rappels automatiques des bumps</li>
+            <li>Notifications de boost</li>
+            <li>Statistiques en temps réel</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Architecture modulaire</h3>
+          <p>Conception professionnelle et extensible :</p>
+          <ul class="feature-list">
+            <li>Système de Cogs pour la modularité</li>
+            <li>Code organisé et maintenable</li>
+            <li>Facile d'ajouter de nouvelles fonctionnalités</li>
+            <li>Configuration JSON flexible</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Contrôle d'accès</h3>
+          <p>Gestion granulaire des permissions :</p>
+          <ul class="feature-list">
+            <li>Restrictions des commandes par rôle</li>
+            <li>Vérification des permissions</li>
+            <li>Logs d'accès</li>
+            <li>Audit trail complet</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="architecture">
+      <h3>Architecture technique</h3>
+      <p>
+        Le bot utilise une architecture basée sur les <strong>Cogs</strong>, ce qui signifie que chaque ensemble de fonctionnalités est isolé dans son propre module. Cette approche offre plusieurs avantages :
+      </p>
+      <ul style="margin: 1rem 0 0 1.5rem;">
+        <li>Code organisé et facile à naviguer</li>
+        <li>Modules réutilisables et testables</li>
+        <li>Déploiement et maintenance simplifiés</li>
+        <li>Extensibilité sans limite</li>
+      </ul>
+      <p style="margin-top: 1rem;">
+        Les données de configuration (rôles, menus, etc.) sont stockées en JSON pour une gestion flexible et facilement modifiable.
+      </p>
+    </section>
+
+    <section class="features-section">
+      <h2>Technologies utilisées</h2>
+      <ul style="line-height: 2;">
+        <li><strong>Python 3</strong> : Langage de programmation principal</li>
+        <li><strong>discord.py</strong> : Bibliothèque pour l'intégration Discord</li>
+        <li><strong>JSON</strong> : Stockage de configuration</li>
+      </ul>
+    </section>
+
+    <section class="features-section">
+      <h2>Apprentissages clés</h2>
+      <p>
+        Ce projet m'a permis de développer mes compétences en :
+      </p>
+      <ul style="line-height: 2; margin-left: 1.5rem;">
+        <li>Architecture de projets Python complexes</li>
+        <li>Gestion de bases de données et configurations</li>
+        <li>Intégration d'APIs (Discord API)</li>
+        <li>Gestion d'erreurs et débogage</li>
+        <li>Conception de systèmes modulaires et scalables</li>
+      </ul>
+    </section>
+
+    <section class="features-section">
+      <div class="project-links">
+        <a href="https://discord.gg/jkfqJP8gKe" target="_blank" class="btn-primary">Rejoindre le Discord</a>
+        <a href="https://github.com/StolnaFR/Le-chat-discord-bot" target="_blank" class="btn-primary">Voir sur GitHub</a>
+      </div>
+    </section>
+    <a class="btn" href="index.html#projects">← Retour aux projets</a>
+  </main>
+
+  <footer>
+    © 2026 — Mathys
+  </footer>
+</body>
+</html>
